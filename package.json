@@ -1,0 +1,20 @@
+{
+  "name": "team-task-tracker",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "dev": "pnpm -C apps/api dev",
+    "build": "pnpm -C apps/api build",
+    "start": "pnpm -C apps/api start",
+    "seed": "node tools/scripts/seed.mjs"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.6.1"
+  }
+}
